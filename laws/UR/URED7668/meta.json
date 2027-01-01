@@ -23,33 +23,33 @@
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2018-01-2518",
       "versions": [
         {
-          "id": "URED7668-original",
-          "shortCode": "URED7668",
-          "label": "Neuradno prečiščeno besedilo",
-          "kind": "consolidated_unofficial",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2024-11-11",
-          "effectiveFrom": "2024-11-11",
-          "effectiveTo": null,
-          "isCurrent": false,
-          "amendsLawIds": [],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2018-01-2518",
-          "proposer": null
-        },
-        {
           "id": "URED7668-npb-URED7668",
           "shortCode": "URED7668-NPB1",
           "label": "Neuradno prečiščeno besedilo (NPB 1)",
           "kind": "consolidated_unofficial",
-          "sequence": 2,
+          "sequence": 1,
           "gazette": null,
           "publishedAt": "2018-07-13",
           "effectiveFrom": "2018-07-13",
           "effectiveTo": null,
-          "isCurrent": true,
+          "isCurrent": false,
           "amendsLawIds": [],
           "sourceUrl": "https://pisrs.si/pregledNpb?id=URED7668",
+          "proposer": null
+        },
+        {
+          "id": "URED7668-original",
+          "shortCode": "URED7668",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 2,
+          "gazette": null,
+          "publishedAt": "2024-11-11",
+          "effectiveFrom": "2024-11-11",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2018-01-2518",
           "proposer": null
         }
       ]
