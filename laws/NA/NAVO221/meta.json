@@ -23,9 +23,9 @@
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2000-01-0096",
       "versions": [
         {
-          "id": "NAVO221-original",
-          "shortCode": "NAVO221",
-          "label": "Neuradno prečiščeno besedilo",
+          "id": "NAVO221-npb-NAVO221",
+          "shortCode": "NAVO221-NPB1",
+          "label": "Neuradno prečiščeno besedilo (NPB 1)",
           "kind": "consolidated_unofficial",
           "sequence": 1,
           "gazette": null,
@@ -34,13 +34,13 @@
           "effectiveTo": null,
           "isCurrent": false,
           "amendsLawIds": [],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2000-01-0096",
+          "sourceUrl": "https://pisrs.si/pregledNpb?id=NAVO221",
           "proposer": null
         },
         {
-          "id": "NAVO221-npb-NAVO221",
-          "shortCode": "NAVO221-NPB1",
-          "label": "Neuradno prečiščeno besedilo (NPB 1)",
+          "id": "NAVO221-original",
+          "shortCode": "NAVO221",
+          "label": "Neuradno prečiščeno besedilo",
           "kind": "consolidated_unofficial",
           "sequence": 2,
           "gazette": null,
@@ -49,7 +49,7 @@
           "effectiveTo": null,
           "isCurrent": true,
           "amendsLawIds": [],
-          "sourceUrl": "https://pisrs.si/pregledNpb?id=NAVO221",
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2000-01-0096",
           "proposer": null
         }
       ]
