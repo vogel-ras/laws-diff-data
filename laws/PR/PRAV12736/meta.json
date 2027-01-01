@@ -23,9 +23,9 @@
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2017-01-0098",
       "versions": [
         {
-          "id": "PRAV12736-original",
-          "shortCode": "PRAV12736",
-          "label": "Neuradno prečiščeno besedilo",
+          "id": "PRAV12736-npb-PRAV12736",
+          "shortCode": "PRAV12736-NPB1",
+          "label": "Neuradno prečiščeno besedilo (NPB 4)",
           "kind": "consolidated_unofficial",
           "sequence": 1,
           "gazette": null,
@@ -34,13 +34,13 @@
           "effectiveTo": null,
           "isCurrent": false,
           "amendsLawIds": [],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2017-01-0098",
+          "sourceUrl": "https://pisrs.si/pregledNpb?id=PRAV12736",
           "proposer": null
         },
         {
-          "id": "PRAV12736-npb-PRAV12736",
-          "shortCode": "PRAV12736-NPB1",
-          "label": "Neuradno prečiščeno besedilo (NPB 4)",
+          "id": "PRAV12736-original",
+          "shortCode": "PRAV12736",
+          "label": "Neuradno prečiščeno besedilo",
           "kind": "consolidated_unofficial",
           "sequence": 2,
           "gazette": null,
@@ -49,7 +49,7 @@
           "effectiveTo": null,
           "isCurrent": true,
           "amendsLawIds": [],
-          "sourceUrl": "https://pisrs.si/pregledNpb?id=PRAV12736",
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2017-01-0098",
           "proposer": null
         }
       ]
