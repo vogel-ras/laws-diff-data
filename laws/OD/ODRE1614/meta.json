@@ -23,33 +23,33 @@
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-2867",
       "versions": [
         {
-          "id": "ODRE1614-original",
-          "shortCode": "ODRE1614",
-          "label": "Neuradno prečiščeno besedilo",
-          "kind": "consolidated_unofficial",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2005-12-02",
-          "effectiveFrom": "2005-12-02",
-          "effectiveTo": null,
-          "isCurrent": false,
-          "amendsLawIds": [],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-2867",
-          "proposer": null
-        },
-        {
           "id": "ODRE1614-npb-ODRE1614",
           "shortCode": "ODRE1614-NPB1",
           "label": "Neuradno prečiščeno besedilo (NPB 1)",
           "kind": "consolidated_unofficial",
-          "sequence": 2,
+          "sequence": 1,
           "gazette": null,
           "publishedAt": "2001-06-27",
           "effectiveFrom": "2001-06-27",
           "effectiveTo": null,
-          "isCurrent": true,
+          "isCurrent": false,
           "amendsLawIds": [],
           "sourceUrl": "https://pisrs.si/pregledNpb?id=ODRE1614",
+          "proposer": null
+        },
+        {
+          "id": "ODRE1614-original",
+          "shortCode": "ODRE1614",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 2,
+          "gazette": null,
+          "publishedAt": "2005-12-02",
+          "effectiveFrom": "2005-12-02",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-2867",
           "proposer": null
         }
       ]
