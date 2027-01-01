@@ -23,9 +23,9 @@
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1996-01-3136",
       "versions": [
         {
-          "id": "ODRE342-original",
-          "shortCode": "ODRE342",
-          "label": "Neuradno prečiščeno besedilo",
+          "id": "ODRE342-npb-ODRE342",
+          "shortCode": "ODRE342-NPB1",
+          "label": "Neuradno prečiščeno besedilo (NPB 1)",
           "kind": "consolidated_unofficial",
           "sequence": 1,
           "gazette": null,
@@ -34,13 +34,13 @@
           "effectiveTo": null,
           "isCurrent": false,
           "amendsLawIds": [],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1996-01-3136",
+          "sourceUrl": "https://pisrs.si/pregledNpb?id=ODRE342",
           "proposer": null
         },
         {
-          "id": "ODRE342-npb-ODRE342",
-          "shortCode": "ODRE342-NPB1",
-          "label": "Neuradno prečiščeno besedilo (NPB 1)",
+          "id": "ODRE342-original",
+          "shortCode": "ODRE342",
+          "label": "Neuradno prečiščeno besedilo",
           "kind": "consolidated_unofficial",
           "sequence": 2,
           "gazette": null,
@@ -49,7 +49,7 @@
           "effectiveTo": null,
           "isCurrent": true,
           "amendsLawIds": [],
-          "sourceUrl": "https://pisrs.si/pregledNpb?id=ODRE342",
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1996-01-3136",
           "proposer": null
         }
       ]
