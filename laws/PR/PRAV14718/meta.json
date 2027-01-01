@@ -23,33 +23,33 @@
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2022-01-2046",
       "versions": [
         {
-          "id": "PRAV14718-original",
-          "shortCode": "PRAV14718",
-          "label": "Neuradno prečiščeno besedilo",
-          "kind": "consolidated_unofficial",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2025-01-20",
-          "effectiveFrom": "2025-01-20",
-          "effectiveTo": null,
-          "isCurrent": false,
-          "amendsLawIds": [],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2022-01-2046",
-          "proposer": null
-        },
-        {
           "id": "PRAV14718-npb-PRAV14718",
           "shortCode": "PRAV14718-NPB1",
           "label": "Neuradno prečiščeno besedilo (NPB 1)",
           "kind": "consolidated_unofficial",
-          "sequence": 2,
+          "sequence": 1,
           "gazette": null,
           "publishedAt": "2022-06-24",
           "effectiveFrom": "2022-06-24",
           "effectiveTo": null,
-          "isCurrent": true,
+          "isCurrent": false,
           "amendsLawIds": [],
           "sourceUrl": "https://pisrs.si/pregledNpb?id=PRAV14718",
+          "proposer": null
+        },
+        {
+          "id": "PRAV14718-original",
+          "shortCode": "PRAV14718",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 2,
+          "gazette": null,
+          "publishedAt": "2025-01-20",
+          "effectiveFrom": "2025-01-20",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2022-01-2046",
           "proposer": null
         }
       ]
