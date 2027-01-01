@@ -23,33 +23,33 @@
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2000-01-4443",
       "versions": [
         {
-          "id": "PRAV3628-original",
-          "shortCode": "PRAV3628",
-          "label": "Neuradno prečiščeno besedilo",
-          "kind": "consolidated_unofficial",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2024-10-28",
-          "effectiveFrom": "2024-10-28",
-          "effectiveTo": null,
-          "isCurrent": false,
-          "amendsLawIds": [],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2000-01-4443",
-          "proposer": null
-        },
-        {
           "id": "PRAV3628-npb-PRAV3628",
           "shortCode": "PRAV3628-NPB1",
           "label": "Neuradno prečiščeno besedilo (NPB 6)",
           "kind": "consolidated_unofficial",
-          "sequence": 2,
+          "sequence": 1,
           "gazette": null,
           "publishedAt": "2000-11-23",
           "effectiveFrom": "2000-11-23",
           "effectiveTo": null,
-          "isCurrent": true,
+          "isCurrent": false,
           "amendsLawIds": [],
           "sourceUrl": "https://pisrs.si/pregledNpb?id=PRAV3628",
+          "proposer": null
+        },
+        {
+          "id": "PRAV3628-original",
+          "shortCode": "PRAV3628",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 2,
+          "gazette": null,
+          "publishedAt": "2024-10-28",
+          "effectiveFrom": "2024-10-28",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2000-01-4443",
           "proposer": null
         }
       ]
