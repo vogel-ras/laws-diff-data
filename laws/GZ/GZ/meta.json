@@ -150,7 +150,7 @@
       "adoptedAt": "2024-04-05",
       "validFrom": "2024-04-05",
       "validTo": null,
-      "latestPublishedAt": "2024-04-05",
+      "latestPublishedAt": "2026-12-30",
       "titleOnly": false,
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2021-01-3972",
       "versions": [
@@ -181,9 +181,65 @@
           "publishedAt": "2024-04-05",
           "effectiveFrom": "2024-04-05",
           "effectiveTo": null,
-          "isCurrent": true,
+          "isCurrent": false,
           "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2021-01-3972",
+          "proposer": null
+        },
+        {
+          "id": "ZAKO8244-amend-ZAKO9701",
+          "shortCode": "GZ-1C",
+          "label": "Sprememba ZAKO9701",
+          "kind": "amendment",
+          "sequence": 3,
+          "gazette": null,
+          "publishedAt": "2026-12-30",
+          "effectiveFrom": "2026-12-30",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [
+            "ZAKO8244"
+          ],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2026-01-3391",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "ZAKO9701",
+      "title": "Zakon o spremembah in dopolnitvah Gradbenega zakona (GZ-1C)",
+      "shortTitle": "Zakon o spremembah in dopolnitvah Gradbenega zakona (GZ-1C)",
+      "shortCode": "GZ-1C",
+      "kind": "zakon",
+      "keywords": [],
+      "municipality": null,
+      "status": "Veljaven predpis",
+      "vrsta": "zakon",
+      "sopNumber": "2026-01-3391",
+      "gazette": null,
+      "issuingBody": null,
+      "adoptedAt": "2026-12-30",
+      "validFrom": "2026-12-30",
+      "validTo": null,
+      "latestPublishedAt": "2026-12-30",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2026-01-3391",
+      "versions": [
+        {
+          "id": "ZAKO9701-original",
+          "shortCode": "GZ-1C",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2026-12-30",
+          "effectiveFrom": "2026-12-30",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [
+            "ZAKO8244"
+          ],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2026-01-3391",
           "proposer": null
         }
       ]
