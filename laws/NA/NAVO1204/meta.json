@@ -23,33 +23,33 @@
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2023-01-2762",
       "versions": [
         {
-          "id": "NAVO1204-original",
-          "shortCode": "NAVO1204",
-          "label": "Neuradno prečiščeno besedilo",
-          "kind": "consolidated_unofficial",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2026-01-09",
-          "effectiveFrom": "2026-01-09",
-          "effectiveTo": null,
-          "isCurrent": false,
-          "amendsLawIds": [],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2023-01-2762",
-          "proposer": null
-        },
-        {
           "id": "NAVO1204-npb-NAVO1204",
           "shortCode": "NAVO1204-NPB1",
           "label": "Neuradno prečiščeno besedilo (NPB 1)",
           "kind": "consolidated_unofficial",
-          "sequence": 2,
+          "sequence": 1,
           "gazette": null,
           "publishedAt": "2023-09-22",
           "effectiveFrom": "2023-09-22",
           "effectiveTo": null,
-          "isCurrent": true,
+          "isCurrent": false,
           "amendsLawIds": [],
           "sourceUrl": "https://pisrs.si/pregledNpb?id=NAVO1204",
+          "proposer": null
+        },
+        {
+          "id": "NAVO1204-original",
+          "shortCode": "NAVO1204",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 2,
+          "gazette": null,
+          "publishedAt": "2026-01-09",
+          "effectiveFrom": "2026-01-09",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2023-01-2762",
           "proposer": null
         }
       ]
