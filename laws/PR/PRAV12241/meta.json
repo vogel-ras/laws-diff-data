@@ -23,33 +23,33 @@
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2014-01-3591",
       "versions": [
         {
-          "id": "PRAV12241-original",
-          "shortCode": "PRAV12241",
-          "label": "Neuradno prečiščeno besedilo",
-          "kind": "consolidated_unofficial",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2024-09-11",
-          "effectiveFrom": "2024-09-11",
-          "effectiveTo": null,
-          "isCurrent": false,
-          "amendsLawIds": [],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2014-01-3591",
-          "proposer": null
-        },
-        {
           "id": "PRAV12241-npb-PRAV12241",
           "shortCode": "PRAV12241-NPB1",
           "label": "Neuradno prečiščeno besedilo (NPB 7)",
           "kind": "consolidated_unofficial",
-          "sequence": 2,
+          "sequence": 1,
           "gazette": null,
           "publishedAt": "2014-12-12",
           "effectiveFrom": "2014-12-12",
           "effectiveTo": null,
-          "isCurrent": true,
+          "isCurrent": false,
           "amendsLawIds": [],
           "sourceUrl": "https://pisrs.si/pregledNpb?id=PRAV12241",
+          "proposer": null
+        },
+        {
+          "id": "PRAV12241-original",
+          "shortCode": "PRAV12241",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 2,
+          "gazette": null,
+          "publishedAt": "2024-09-11",
+          "effectiveFrom": "2024-09-11",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2014-01-3591",
           "proposer": null
         }
       ]
