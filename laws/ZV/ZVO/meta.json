@@ -18,7 +18,7 @@
       "adoptedAt": "2025-04-01",
       "validFrom": "2025-04-01",
       "validTo": null,
-      "latestPublishedAt": "2025-04-01",
+      "latestPublishedAt": "2026-12-24",
       "titleOnly": false,
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2022-01-0873",
       "versions": [
@@ -49,9 +49,65 @@
           "publishedAt": "2025-04-01",
           "effectiveFrom": "2025-04-01",
           "effectiveTo": null,
-          "isCurrent": true,
+          "isCurrent": false,
           "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2022-01-0873",
+          "proposer": null
+        },
+        {
+          "id": "ZAKO8286-amend-ZAKO9556",
+          "shortCode": "ZVO-2B",
+          "label": "Sprememba ZAKO9556",
+          "kind": "amendment",
+          "sequence": 3,
+          "gazette": null,
+          "publishedAt": "2026-12-24",
+          "effectiveFrom": "2026-12-24",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [
+            "ZAKO8286"
+          ],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2026-01-3334",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "ZAKO9556",
+      "title": "Zakon o spremembah in dopolnitvah Zakona o varstvu okolja (ZVO-2B)",
+      "shortTitle": "Zakon o spremembah in dopolnitvah Zakona o varstvu okolja (ZVO-2B)",
+      "shortCode": "ZVO-2B",
+      "kind": "zakon",
+      "keywords": [],
+      "municipality": null,
+      "status": "Veljaven predpis",
+      "vrsta": "zakon",
+      "sopNumber": "2026-01-3334",
+      "gazette": null,
+      "issuingBody": null,
+      "adoptedAt": "2026-12-24",
+      "validFrom": "2026-12-24",
+      "validTo": null,
+      "latestPublishedAt": "2026-12-24",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2026-01-3334",
+      "versions": [
+        {
+          "id": "ZAKO9556-original",
+          "shortCode": "ZVO-2B",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2026-12-24",
+          "effectiveFrom": "2026-12-24",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [
+            "ZAKO8286"
+          ],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2026-01-3334",
           "proposer": null
         }
       ]
