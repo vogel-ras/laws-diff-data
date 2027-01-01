@@ -3,6 +3,80 @@
   "path": "ordinances/TR/Tržič",
   "members": [
     {
+      "id": "AKT_454",
+      "title": "Akt o določitvi omrežnine za distribucijsko omrežje zemeljskega plina na geografskem območju Občine Tržič",
+      "shortTitle": "Akt o določitvi omrežnine za distribucijsko omrežje zemeljskega plina na geografskem območju Občine Tržič",
+      "shortCode": "AKT_454",
+      "kind": "akt",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neznano",
+      "vrsta": "akt",
+      "sopNumber": "2007-01-1412",
+      "gazette": null,
+      "issuingBody": null,
+      "adoptedAt": "2007-03-29",
+      "validFrom": "2007-03-29",
+      "validTo": null,
+      "latestPublishedAt": "2007-03-29",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2007-01-1412",
+      "versions": [
+        {
+          "id": "AKT_454-original",
+          "shortCode": "AKT_454",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2007-03-29",
+          "effectiveFrom": "2007-03-29",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2007-01-1412",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "AKT_551",
+      "title": "Akt o določitvi omrežnine za distribucijsko omrežje zemeljskega plina na geografskem območju Občine Tržič",
+      "shortTitle": "Akt o določitvi omrežnine za distribucijsko omrežje zemeljskega plina na geografskem območju Občine Tržič",
+      "shortCode": "AKT_551",
+      "kind": "akt",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "akt",
+      "sopNumber": "2008-01-4413",
+      "gazette": null,
+      "issuingBody": "Javna agencija Republike Slovenije za energijo",
+      "adoptedAt": "2008-10-30",
+      "validFrom": "2008-10-30",
+      "validTo": null,
+      "latestPublishedAt": "2008-10-30",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-4413",
+      "versions": [
+        {
+          "id": "AKT_551-original",
+          "shortCode": "AKT_551",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2008-10-30",
+          "effectiveFrom": "2008-10-30",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-4413",
+          "proposer": null
+        }
+      ]
+    },
+    {
       "id": "MP_AKT_65",
       "title": "Začasni statutarni akt Občine Tržič (AKT_)",
       "shortTitle": "Začasni statutarni akt Občine Tržič (AKT_)",
@@ -1365,9 +1439,7 @@
           "effectiveFrom": "1997-12-10",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO13301"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1997-01-3674",
           "proposer": null
         }
@@ -1404,9 +1476,7 @@
           "effectiveFrom": "1997-12-26",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11654"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1997-01-3986",
           "proposer": null
         }
@@ -1445,6 +1515,43 @@
           "isCurrent": true,
           "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1997-01-3987",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "MP_ODLO12313",
+      "title": "Odlok o spremembi odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortTitle": "Odlok o spremembi odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortCode": "MP_ODLO12313",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "1997-01-3989",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "1997-12-26",
+      "validFrom": "1997-12-26",
+      "validTo": null,
+      "latestPublishedAt": "1997-12-26",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1997-01-3989",
+      "versions": [
+        {
+          "id": "MP_ODLO12313-original",
+          "shortCode": "MP_ODLO12313",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "1997-12-26",
+          "effectiveFrom": "1997-12-26",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1997-01-3989",
           "proposer": null
         }
       ]
@@ -1665,9 +1772,7 @@
           "effectiveFrom": "1996-03-01",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO17660"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1996-01-0622",
           "proposer": null
         }
@@ -1859,6 +1964,43 @@
       ]
     },
     {
+      "id": "MP_ODLO13969",
+      "title": "Odlok o spremembah odloka o organizaciji in delovnem področju občinske uprave (ODLO)",
+      "shortTitle": "Odlok o spremembah odloka o organizaciji in delovnem področju občinske uprave (ODLO)",
+      "shortCode": "MP_ODLO13969",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "1996-01-3559",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "1996-11-08",
+      "validFrom": "1996-11-08",
+      "validTo": null,
+      "latestPublishedAt": "1996-11-08",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1996-01-3559",
+      "versions": [
+        {
+          "id": "MP_ODLO13969-original",
+          "shortCode": "MP_ODLO13969",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "1996-11-08",
+          "effectiveFrom": "1996-11-08",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1996-01-3559",
+          "proposer": null
+        }
+      ]
+    },
+    {
       "id": "MP_ODLO14455",
       "title": "Odlok o spremembi odloka o sprejetju zazidalnega načrta 26 S3 - Senično - \"Podovnca\" (ODLO)",
       "shortTitle": "Odlok o spremembi odloka o sprejetju zazidalnega načrta 26 S3 - Senično - \"Podovnca\" (ODLO)",
@@ -1889,9 +2031,7 @@
           "effectiveFrom": "1996-02-16",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO14733"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1996-01-0490",
           "proposer": null
         }
@@ -2113,9 +2253,7 @@
           "effectiveFrom": "2005-10-25",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11060"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2005-01-4179",
           "proposer": null
         }
@@ -2189,9 +2327,7 @@
           "effectiveFrom": "2005-11-15",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO8781"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2005-01-4468",
           "proposer": null
         }
@@ -2272,45 +2408,6 @@
       ]
     },
     {
-      "id": "MP_ODLO15896",
-      "title": "Odlok o spremembi odloka o odvajanju in čiščenju odpadnih in padavinskih voda v občini Postojna (ODLO)",
-      "shortTitle": "Odlok o spremembi odloka o odvajanju in čiščenju odpadnih in padavinskih voda v občini Postojna (ODLO)",
-      "shortCode": "MP_ODLO15896",
-      "kind": "odlok",
-      "keywords": [],
-      "municipality": "Postojna",
-      "status": "Veljaven predpis",
-      "vrsta": "občinski odlok",
-      "sopNumber": "1991-01-0194",
-      "gazette": null,
-      "issuingBody": "Občina Postojna",
-      "adoptedAt": "1991-07-12",
-      "validFrom": "1991-07-12",
-      "validTo": null,
-      "latestPublishedAt": "1991-07-12",
-      "titleOnly": false,
-      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1991-01-0194",
-      "versions": [
-        {
-          "id": "MP_ODLO15896-original",
-          "shortCode": "MP_ODLO15896",
-          "label": "Izvorno besedilo",
-          "kind": "original",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "1991-07-12",
-          "effectiveFrom": "1991-07-12",
-          "effectiveTo": null,
-          "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO4154"
-          ],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1991-01-0194",
-          "proposer": null
-        }
-      ]
-    },
-    {
       "id": "MP_ODLO15980",
       "title": "Odlok o spremembah in dopolnitvah odloka o javnem redu in miru v občini Tržič (ODLO)",
       "shortTitle": "Odlok o spremembah in dopolnitvah odloka o javnem redu in miru v občini Tržič (ODLO)",
@@ -2341,9 +2438,7 @@
           "effectiveFrom": "1991-08-08",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO17872"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1991-01-0407",
           "proposer": null
         }
@@ -2565,10 +2660,45 @@
           "effectiveFrom": "2005-12-29",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO16026"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2005-01-5525",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "MP_ODLO16404",
+      "title": "Odlok o spremembah odloka o davkih občanov v občini Tržič (ODLO)",
+      "shortTitle": "Odlok o spremembah odloka o davkih občanov v občini Tržič (ODLO)",
+      "shortCode": "MP_ODLO16404",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Veljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "1992-01-0146",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "1992-01-17",
+      "validFrom": "1992-01-17",
+      "validTo": null,
+      "latestPublishedAt": "1992-01-17",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1992-01-0146",
+      "versions": [
+        {
+          "id": "MP_ODLO16404-original",
+          "shortCode": "MP_ODLO16404",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "1992-01-17",
+          "effectiveFrom": "1992-01-17",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1992-01-0146",
           "proposer": null
         }
       ]
@@ -2722,6 +2852,43 @@
       ]
     },
     {
+      "id": "MP_ODLO16782",
+      "title": "Odlok o spremembah in dopolnitvah odloka o ustanovitvi javnih zavodov na področju vzgoje in izobraževanja ter vzgoje in varstva predšolskih otrok (ODLO)",
+      "shortTitle": "Odlok o spremembah in dopolnitvah odloka o ustanovitvi javnih zavodov na področju vzgoje in izobraževanja ter vzgoje in varstva predšolskih otrok (ODLO)",
+      "shortCode": "MP_ODLO16782",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "1992-01-1424",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "1992-06-05",
+      "validFrom": "1992-06-05",
+      "validTo": null,
+      "latestPublishedAt": "1992-06-05",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1992-01-1424",
+      "versions": [
+        {
+          "id": "MP_ODLO16782-original",
+          "shortCode": "MP_ODLO16782",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "1992-06-05",
+          "effectiveFrom": "1992-06-05",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1992-01-1424",
+          "proposer": null
+        }
+      ]
+    },
+    {
       "id": "MP_ODLO16783",
       "title": "Odlok o ustanovitvi javnega zavoda Glasbena šola Tržič (ODLO)",
       "shortTitle": "Odlok o ustanovitvi javnega zavoda Glasbena šola Tržič (ODLO)",
@@ -2789,9 +2956,7 @@
           "effectiveFrom": "1992-09-28",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO16607"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1992-01-2155",
           "proposer": null
         }
@@ -2904,6 +3069,43 @@
           "isCurrent": true,
           "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1993-01-0207",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "MP_ODLO17306",
+      "title": "Odlok o spremembah odloka o poslovnem času v občini Tržič (ODLO)",
+      "shortTitle": "Odlok o spremembah odloka o poslovnem času v občini Tržič (ODLO)",
+      "shortCode": "MP_ODLO17306",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Veljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "1993-01-0623",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "1993-03-12",
+      "validFrom": "1993-03-12",
+      "validTo": null,
+      "latestPublishedAt": "1993-03-12",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1993-01-0623",
+      "versions": [
+        {
+          "id": "MP_ODLO17306-original",
+          "shortCode": "MP_ODLO17306",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "1993-03-12",
+          "effectiveFrom": "1993-03-12",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1993-01-0623",
           "proposer": null
         }
       ]
@@ -3235,9 +3437,7 @@
           "effectiveFrom": "1993-12-23",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO17479"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1993-01-2561",
           "proposer": null
         }
@@ -3607,9 +3807,7 @@
           "effectiveFrom": "1994-12-27",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO18058"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1994-01-2971",
           "proposer": null
         }
@@ -3683,9 +3881,7 @@
           "effectiveFrom": "1994-12-30",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO16080"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1994-01-3012",
           "proposer": null
         }
@@ -3759,9 +3955,7 @@
           "effectiveFrom": "2006-05-19",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO3111"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2006-01-2251",
           "proposer": null
         }
@@ -3800,45 +3994,6 @@
           "isCurrent": true,
           "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2006-01-3132",
-          "proposer": null
-        }
-      ]
-    },
-    {
-      "id": "MP_ODLO19525",
-      "title": "Odlok o spremembah in dopolnitvah Odloka o odvajanju in čiščenju odpadnih in padavinskih voda na območju Občine Črenšovci (ODLO)",
-      "shortTitle": "Odlok o spremembah in dopolnitvah Odloka o odvajanju in čiščenju odpadnih in padavinskih voda na območju Občine Črenšovci (ODLO)",
-      "shortCode": "MP_ODLO19525",
-      "kind": "odlok",
-      "keywords": [],
-      "municipality": "Črenšovci",
-      "status": "Veljaven predpis",
-      "vrsta": "občinski odlok",
-      "sopNumber": "2006-01-4011",
-      "gazette": null,
-      "issuingBody": "Občina Črenšovci",
-      "adoptedAt": "2006-09-05",
-      "validFrom": "2006-09-05",
-      "validTo": null,
-      "latestPublishedAt": "2006-09-05",
-      "titleOnly": false,
-      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2006-01-4011",
-      "versions": [
-        {
-          "id": "MP_ODLO19525-original",
-          "shortCode": "MP_ODLO19525",
-          "label": "Izvorno besedilo",
-          "kind": "original",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2006-09-05",
-          "effectiveFrom": "2006-09-05",
-          "effectiveTo": null,
-          "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO4154"
-          ],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2006-01-4011",
           "proposer": null
         }
       ]
@@ -3985,9 +4140,7 @@
           "effectiveFrom": "2007-07-20",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO3111"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2007-01-3610",
           "proposer": null
         }
@@ -4172,9 +4325,7 @@
           "effectiveFrom": "2007-12-27",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO12666"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2007-01-6156",
           "proposer": null
         }
@@ -4359,9 +4510,7 @@
           "effectiveFrom": "2008-03-07",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO1074"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-0879",
           "proposer": null
         }
@@ -4435,9 +4584,7 @@
           "effectiveFrom": "2008-05-05",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11009"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-1941",
           "proposer": null
         }
@@ -4474,9 +4621,7 @@
           "effectiveFrom": "2008-05-07",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11011"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-1968",
           "proposer": null
         }
@@ -4587,9 +4732,7 @@
           "effectiveFrom": "2008-07-22",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO17881"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-3337",
           "proposer": null
         }
@@ -4700,9 +4843,7 @@
           "effectiveFrom": "2008-11-21",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO1305"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-4765",
           "proposer": null
         }
@@ -4739,9 +4880,7 @@
           "effectiveFrom": "2008-11-21",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO20153"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-4766",
           "proposer": null
         }
@@ -4963,9 +5102,7 @@
           "effectiveFrom": "2009-05-04",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO21684"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2009-01-1625",
           "proposer": null
         }
@@ -5076,9 +5213,7 @@
           "effectiveFrom": "2009-09-25",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO7030"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2009-01-3278",
           "proposer": null
         }
@@ -5189,9 +5324,7 @@
           "effectiveFrom": "2009-11-20",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO7030"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2009-01-4100",
           "proposer": null
         }
@@ -5265,9 +5398,7 @@
           "effectiveFrom": "2009-12-18",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO20377"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2009-01-4652",
           "proposer": null
         }
@@ -5304,9 +5435,7 @@
           "effectiveFrom": "2009-12-18",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11011"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2009-01-4653",
           "proposer": null
         }
@@ -5343,10 +5472,45 @@
           "effectiveFrom": "2009-12-18",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11009"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2009-01-4654",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "MP_ODLO28749",
+      "title": "Odlok o spremembi Odloka o ustanovitvi javnega zavoda – Zavod za prenovo mesta Tržič Revital PREIMENOVANJE ODLOKA: Odlok o ustanovitvi Javnega zavoda za turizem Tržič     (ODLO)",
+      "shortTitle": "Odlok o spremembi Odloka o ustanovitvi javnega zavoda – Zavod za prenovo mesta Tržič Revital PREIMENOVANJE ODLOKA: Odlok o ustanovitvi Javnega zavoda za turizem Tržič     (ODLO)",
+      "shortCode": "MP_ODLO28749",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "2009-01-4869",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2009-12-24",
+      "validFrom": "2009-12-24",
+      "validTo": null,
+      "latestPublishedAt": "2009-12-24",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2009-01-4869",
+      "versions": [
+        {
+          "id": "MP_ODLO28749-original",
+          "shortCode": "MP_ODLO28749",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2009-12-24",
+          "effectiveFrom": "2009-12-24",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2009-01-4869",
           "proposer": null
         }
       ]
@@ -5493,10 +5657,45 @@
           "effectiveFrom": "2010-03-30",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO16783"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2010-01-1150",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "MP_ODLO29394",
+      "title": "Odlok o spremembah in dopolnitvah Odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortTitle": "Odlok o spremembah in dopolnitvah Odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortCode": "MP_ODLO29394",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "2010-01-1152",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2010-03-30",
+      "validFrom": "2010-03-30",
+      "validTo": null,
+      "latestPublishedAt": "2010-03-30",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2010-01-1152",
+      "versions": [
+        {
+          "id": "MP_ODLO29394-original",
+          "shortCode": "MP_ODLO29394",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2010-03-30",
+          "effectiveFrom": "2010-03-30",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2010-01-1152",
           "proposer": null
         }
       ]
@@ -5532,9 +5731,7 @@
           "effectiveFrom": "2010-03-30",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO21907"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2010-01-1154",
           "proposer": null
         }
@@ -5571,9 +5768,7 @@
           "effectiveFrom": "2010-05-07",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO9583"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2010-01-1820",
           "proposer": null
         }
@@ -5723,6 +5918,80 @@
           "isCurrent": true,
           "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-0180",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "MP_ODLO3054",
+      "title": "Odlok o spremembi odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortTitle": "Odlok o spremembi odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortCode": "MP_ODLO3054",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "2001-01-0181",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2001-01-12",
+      "validFrom": "2001-01-12",
+      "validTo": null,
+      "latestPublishedAt": "2001-01-12",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-0181",
+      "versions": [
+        {
+          "id": "MP_ODLO3054-original",
+          "shortCode": "MP_ODLO3054",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2001-01-12",
+          "effectiveFrom": "2001-01-12",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-0181",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "MP_ODLO3055",
+      "title": "Odlok o spremembi odloka o organizaciji in delovnem področju občinske uprave (ODLO)",
+      "shortTitle": "Odlok o spremembi odloka o organizaciji in delovnem področju občinske uprave (ODLO)",
+      "shortCode": "MP_ODLO3055",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "2001-01-0182",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2001-01-12",
+      "validFrom": "2001-01-12",
+      "validTo": null,
+      "latestPublishedAt": "2001-01-12",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-0182",
+      "versions": [
+        {
+          "id": "MP_ODLO3055-original",
+          "shortCode": "MP_ODLO3055",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2001-01-12",
+          "effectiveFrom": "2001-01-12",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-0182",
           "proposer": null
         }
       ]
@@ -5906,9 +6175,7 @@
           "effectiveFrom": "2011-01-07",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11060"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2011-01-0017",
           "proposer": null
         }
@@ -5945,9 +6212,7 @@
           "effectiveFrom": "2011-01-07",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO17881"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2011-01-0019",
           "proposer": null
         }
@@ -5984,9 +6249,7 @@
           "effectiveFrom": "2011-01-07",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO13036"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2011-01-0018",
           "proposer": null
         }
@@ -6245,9 +6508,7 @@
           "effectiveFrom": "2011-03-31",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO29916"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2011-01-1034",
           "proposer": null
         }
@@ -6284,9 +6545,7 @@
           "effectiveFrom": "2011-05-06",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO31415"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2011-01-1720",
           "proposer": null
         }
@@ -6323,9 +6582,7 @@
           "effectiveFrom": "2011-05-06",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO6383"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2011-01-1721",
           "proposer": null
         }
@@ -6436,9 +6693,7 @@
           "effectiveFrom": "2011-10-25",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO31415"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2011-01-3637",
           "proposer": null
         }
@@ -6549,9 +6804,7 @@
           "effectiveFrom": "2012-05-11",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO27119"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2012-01-1525",
           "proposer": null
         }
@@ -6625,9 +6878,7 @@
           "effectiveFrom": "2012-05-11",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO27644"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2012-01-1536",
           "proposer": null
         }
@@ -6738,9 +6989,7 @@
           "effectiveFrom": "2012-12-14",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO7030"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2012-01-3700",
           "proposer": null
         }
@@ -6821,6 +7070,43 @@
       ]
     },
     {
+      "id": "MP_ODLO35471",
+      "title": "Odlok o spremembah in dopolnitvah Odloka o nadomestilu za uporabo stavbnega zemljišča v Občini Tržič (ODLO)",
+      "shortTitle": "Odlok o spremembah in dopolnitvah Odloka o nadomestilu za uporabo stavbnega zemljišča v Občini Tržič (ODLO)",
+      "shortCode": "MP_ODLO35471",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "2013-01-1211",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2013-04-12",
+      "validFrom": "2013-04-12",
+      "validTo": null,
+      "latestPublishedAt": "2013-04-12",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2013-01-1211",
+      "versions": [
+        {
+          "id": "MP_ODLO35471-original",
+          "shortCode": "MP_ODLO35471",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2013-04-12",
+          "effectiveFrom": "2013-04-12",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2013-01-1211",
+          "proposer": null
+        }
+      ]
+    },
+    {
       "id": "MP_ODLO35472",
       "title": "Odlok o spremembi Odloka o urejanju in čiščenju javnih površin na območju Občine Tržič (ODLO)",
       "shortTitle": "Odlok o spremembi Odloka o urejanju in čiščenju javnih površin na območju Občine Tržič (ODLO)",
@@ -6888,9 +7174,7 @@
           "effectiveFrom": "2013-05-13",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO34573"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2013-01-1628",
           "proposer": null
         }
@@ -6927,9 +7211,7 @@
           "effectiveFrom": "2013-05-13",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO9583"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2013-01-1629",
           "proposer": null
         }
@@ -6966,9 +7248,7 @@
           "effectiveFrom": "2013-06-21",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO27413"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2013-01-2047",
           "proposer": null
         }
@@ -7042,9 +7322,7 @@
           "effectiveFrom": "2013-11-08",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11011"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2013-01-3357",
           "proposer": null
         }
@@ -7081,9 +7359,7 @@
           "effectiveFrom": "2013-11-08",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO6384"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2013-01-3356",
           "proposer": null
         }
@@ -7120,9 +7396,7 @@
           "effectiveFrom": "2001-05-18",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO3053"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-2293",
           "proposer": null
         }
@@ -7196,9 +7470,7 @@
           "effectiveFrom": "2014-03-03",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO31721"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2014-01-0537",
           "proposer": null
         }
@@ -7346,9 +7618,7 @@
           "effectiveFrom": "2014-06-09",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO36834"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2014-01-1726",
           "proposer": null
         }
@@ -7385,9 +7655,7 @@
           "effectiveFrom": "2001-06-14",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO3111"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-2712",
           "proposer": null
         }
@@ -7424,49 +7692,8 @@
           "effectiveFrom": "2001-06-14",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO1074"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-2713",
-          "proposer": null
-        }
-      ]
-    },
-    {
-      "id": "MP_ODLO37923",
-      "title": "Odlok o spremembah in dopolnitvah Odloka o ustanovitvi javnih vzgojno-izobraževalnih zavodov s področja osnovnega šolstva v Občini Litija (ODLO)",
-      "shortTitle": "Odlok o spremembah in dopolnitvah Odloka o ustanovitvi javnih vzgojno-izobraževalnih zavodov s področja osnovnega šolstva v Občini Litija (ODLO)",
-      "shortCode": "MP_ODLO37923",
-      "kind": "odlok",
-      "keywords": [],
-      "municipality": "Litija",
-      "status": "Veljaven predpis",
-      "vrsta": "občinski odlok",
-      "sopNumber": "2014-01-2904",
-      "gazette": null,
-      "issuingBody": "Občina Litija",
-      "adoptedAt": "2014-09-26",
-      "validFrom": "2014-09-26",
-      "validTo": null,
-      "latestPublishedAt": "2014-09-26",
-      "titleOnly": false,
-      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2014-01-2904",
-      "versions": [
-        {
-          "id": "MP_ODLO37923-original",
-          "shortCode": "MP_ODLO37923",
-          "label": "Izvorno besedilo",
-          "kind": "original",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2014-09-26",
-          "effectiveFrom": "2014-09-26",
-          "effectiveTo": null,
-          "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11011"
-          ],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2014-01-2904",
           "proposer": null
         }
       ]
@@ -7502,9 +7729,7 @@
           "effectiveFrom": "2001-07-09",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO2278"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-3046",
           "proposer": null
         }
@@ -7541,9 +7766,7 @@
           "effectiveFrom": "2001-07-09",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO844"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-3047",
           "proposer": null
         }
@@ -7654,9 +7877,7 @@
           "effectiveFrom": "2015-06-26",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO38476"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2015-01-1929",
           "proposer": null
         }
@@ -7730,9 +7951,7 @@
           "effectiveFrom": "2015-07-20",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO34573"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2015-01-2273",
           "proposer": null
         }
@@ -7843,9 +8062,7 @@
           "effectiveFrom": "2015-12-30",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO29916"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2015-01-4385",
           "proposer": null
         }
@@ -7993,9 +8210,7 @@
           "effectiveFrom": "2001-10-10",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO3053"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-4160",
           "proposer": null
         }
@@ -8069,9 +8284,7 @@
           "effectiveFrom": "2016-10-20",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO31721"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2016-01-2803",
           "proposer": null
         }
@@ -8330,9 +8543,7 @@
           "effectiveFrom": "2017-06-16",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO36834"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2017-01-1662",
           "proposer": null
         }
@@ -8369,9 +8580,7 @@
           "effectiveFrom": "2017-07-14",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO27413"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2017-01-1994",
           "proposer": null
         }
@@ -8452,45 +8661,6 @@
       ]
     },
     {
-      "id": "MP_ODLO42009",
-      "title": "Odlok o spremembah in dopolnitvah Odloka o ustanovitvi javnih vzgojno-izobraževalnih zavodov na področju osnovnega šolstva v Občini Litija (ODLO)",
-      "shortTitle": "Odlok o spremembah in dopolnitvah Odloka o ustanovitvi javnih vzgojno-izobraževalnih zavodov na področju osnovnega šolstva v Občini Litija (ODLO)",
-      "shortCode": "MP_ODLO42009",
-      "kind": "odlok",
-      "keywords": [],
-      "municipality": "Litija",
-      "status": "Veljaven predpis",
-      "vrsta": "občinski odlok",
-      "sopNumber": "2017-01-3764",
-      "gazette": null,
-      "issuingBody": "Občina Litija",
-      "adoptedAt": "2017-12-27",
-      "validFrom": "2017-12-27",
-      "validTo": null,
-      "latestPublishedAt": "2017-12-27",
-      "titleOnly": false,
-      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2017-01-3764",
-      "versions": [
-        {
-          "id": "MP_ODLO42009-original",
-          "shortCode": "MP_ODLO42009",
-          "label": "Izvorno besedilo",
-          "kind": "original",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2017-12-27",
-          "effectiveFrom": "2017-12-27",
-          "effectiveTo": null,
-          "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11011"
-          ],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2017-01-3764",
-          "proposer": null
-        }
-      ]
-    },
-    {
       "id": "MP_ODLO42090",
       "title": "Odlok o Občinskem podrobnem prostorskem načrtu za območje enote urejanja prostora z oznako LEŠ 03 (ODLO)",
       "shortTitle": "Odlok o Občinskem podrobnem prostorskem načrtu za območje enote urejanja prostora z oznako LEŠ 03 (ODLO)",
@@ -8528,6 +8698,43 @@
       ]
     },
     {
+      "id": "MP_ODLO4214",
+      "title": "Odlok o spremembi odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortTitle": "Odlok o spremembi odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortCode": "MP_ODLO4214",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "2001-01-4725",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2001-11-23",
+      "validFrom": "2001-11-23",
+      "validTo": null,
+      "latestPublishedAt": "2001-11-23",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-4725",
+      "versions": [
+        {
+          "id": "MP_ODLO4214-original",
+          "shortCode": "MP_ODLO4214",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2001-11-23",
+          "effectiveFrom": "2001-11-23",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-4725",
+          "proposer": null
+        }
+      ]
+    },
+    {
       "id": "MP_ODLO4224",
       "title": "Odlok o spremembah in dopolnitvah odloka o ravnanju s komunalnimi odpadki v Občini Tržič (ODLO)",
       "shortTitle": "Odlok o spremembah in dopolnitvah odloka o ravnanju s komunalnimi odpadki v Občini Tržič (ODLO)",
@@ -8558,9 +8765,7 @@
           "effectiveFrom": "2001-12-17",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO1074"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-5072",
           "proposer": null
         }
@@ -8930,49 +9135,8 @@
           "effectiveFrom": "2019-02-07",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO31721"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2019-01-0281",
-          "proposer": null
-        }
-      ]
-    },
-    {
-      "id": "MP_ODLO43321",
-      "title": "Odlok o spremembah in dopolnitvah Odloka o ustanovitvi javnih vzgojno-izobraževalnih zavodov na področju osnovnega šolstva v Občini Litija (ODLO)",
-      "shortTitle": "Odlok o spremembah in dopolnitvah Odloka o ustanovitvi javnih vzgojno-izobraževalnih zavodov na področju osnovnega šolstva v Občini Litija (ODLO)",
-      "shortCode": "MP_ODLO43321",
-      "kind": "odlok",
-      "keywords": [],
-      "municipality": "Litija",
-      "status": "Veljaven predpis",
-      "vrsta": "občinski odlok",
-      "sopNumber": "2019-01-0361",
-      "gazette": null,
-      "issuingBody": "Občina Litija",
-      "adoptedAt": "2019-02-15",
-      "validFrom": "2019-02-15",
-      "validTo": null,
-      "latestPublishedAt": "2019-02-15",
-      "titleOnly": false,
-      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2019-01-0361",
-      "versions": [
-        {
-          "id": "MP_ODLO43321-original",
-          "shortCode": "MP_ODLO43321",
-          "label": "Izvorno besedilo",
-          "kind": "original",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2019-02-15",
-          "effectiveFrom": "2019-02-15",
-          "effectiveTo": null,
-          "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11011"
-          ],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2019-01-0361",
           "proposer": null
         }
       ]
@@ -9045,9 +9209,7 @@
           "effectiveFrom": "2019-03-01",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO31721"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2019-01-0499",
           "proposer": null
         }
@@ -9084,9 +9246,7 @@
           "effectiveFrom": "2019-11-15",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO21684"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2019-01-3049",
           "proposer": null
         }
@@ -9160,9 +9320,7 @@
           "effectiveFrom": "2019-12-13",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO40096"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2019-01-3357",
           "proposer": null
         }
@@ -9273,9 +9431,7 @@
           "effectiveFrom": "2019-12-31",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO9583"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2019-01-3859",
           "proposer": null
         }
@@ -9386,9 +9542,7 @@
           "effectiveFrom": "2002-01-04",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO12125"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-0033",
           "proposer": null
         }
@@ -9536,9 +9690,7 @@
           "effectiveFrom": "2020-10-02",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO21684"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2020-01-2407",
           "proposer": null
         }
@@ -9612,9 +9764,7 @@
           "effectiveFrom": "2020-12-11",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO27413"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2020-01-3266",
           "proposer": null
         }
@@ -9651,9 +9801,7 @@
           "effectiveFrom": "2021-02-05",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO2095"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2021-01-0393",
           "proposer": null
         }
@@ -9690,9 +9838,7 @@
           "effectiveFrom": "2002-01-25",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO3135"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-0339",
           "proposer": null
         }
@@ -9729,9 +9875,7 @@
           "effectiveFrom": "2002-01-25",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO3111"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-0340",
           "proposer": null
         }
@@ -9879,9 +10023,7 @@
           "effectiveFrom": "2021-06-04",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO7030"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2021-01-1930",
           "proposer": null
         }
@@ -9955,9 +10097,7 @@
           "effectiveFrom": "2021-07-02",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO31721"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2021-01-2309",
           "proposer": null
         }
@@ -10223,6 +10363,43 @@
       ]
     },
     {
+      "id": "MP_ODLO4699",
+      "title": "Odlok o spremembi odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortTitle": "Odlok o spremembi odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortCode": "MP_ODLO4699",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "2002-01-1065",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2002-03-15",
+      "validFrom": "2002-03-15",
+      "validTo": null,
+      "latestPublishedAt": "2002-03-15",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-1065",
+      "versions": [
+        {
+          "id": "MP_ODLO4699-original",
+          "shortCode": "MP_ODLO4699",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2002-03-15",
+          "effectiveFrom": "2002-03-15",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-1065",
+          "proposer": null
+        }
+      ]
+    },
+    {
       "id": "MP_ODLO4700",
       "title": "Odlok o spremembah odloka o javnem redu in miru v Občini Tržič (ODLO)",
       "shortTitle": "Odlok o spremembah odloka o javnem redu in miru v Občini Tržič (ODLO)",
@@ -10253,9 +10430,7 @@
           "effectiveFrom": "2002-03-15",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO17872"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-1066",
           "proposer": null
         }
@@ -10292,9 +10467,7 @@
           "effectiveFrom": "2002-03-15",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO3135"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-1067",
           "proposer": null
         }
@@ -10412,45 +10585,6 @@
       ]
     },
     {
-      "id": "MP_ODLO47537",
-      "title": "Odlok o spremembah in dopolnitvah Odloka o ustanovitvi javnih vzgojno-izobraževalnih zavodov Osnovna šola Jelšane, Osnovna šola Toneta Tomšiča Knežak, Osnovna šola Podgora Kuteževo, Osnovna šola Rudolfa Ukoviča Podgrad, Osnovna šola Rudija Mahniča Brkinca Pregarje (ODLO)",
-      "shortTitle": "Odlok o spremembah in dopolnitvah Odloka o ustanovitvi javnih vzgojno-izobraževalnih zavodov Osnovna šola Jelšane, Osnovna šola Toneta Tomšiča Knežak, Osnovna šola Podgora Kuteževo, Osnovna šola Rudolfa Ukoviča Podgrad, Osnovna šola Rudija Mahniča Brkinca Pregarje (ODLO)",
-      "shortCode": "MP_ODLO47537",
-      "kind": "odlok",
-      "keywords": [],
-      "municipality": "Ilirska Bistrica",
-      "status": "Veljaven predpis",
-      "vrsta": "občinski odlok",
-      "sopNumber": "2023-01-0571",
-      "gazette": null,
-      "issuingBody": "Občina Ilirska Bistrica",
-      "adoptedAt": "2023-03-03",
-      "validFrom": "2023-03-03",
-      "validTo": null,
-      "latestPublishedAt": "2023-03-03",
-      "titleOnly": false,
-      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2023-01-0571",
-      "versions": [
-        {
-          "id": "MP_ODLO47537-original",
-          "shortCode": "MP_ODLO47537",
-          "label": "Izvorno besedilo",
-          "kind": "original",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2023-03-03",
-          "effectiveFrom": "2023-03-03",
-          "effectiveTo": null,
-          "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11011"
-          ],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2023-01-0571",
-          "proposer": null
-        }
-      ]
-    },
-    {
       "id": "MP_ODLO47606",
       "title": "Odlok o spremembah in dopolnitvah Odloka o proračunu Občine Tržič za leto 2023 (ODLO)",
       "shortTitle": "Odlok o spremembah in dopolnitvah Odloka o proračunu Občine Tržič za leto 2023 (ODLO)",
@@ -10481,9 +10615,7 @@
           "effectiveFrom": "2023-03-24",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO47355"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2023-01-0962",
           "proposer": null
         }
@@ -10520,10 +10652,45 @@
           "effectiveFrom": "2023-05-26",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO47355"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2023-01-1808",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "MP_ODLO47863",
+      "title": "Odlok o spremembah in dopolnitvah Odloka o ustanovitvi Skupne občinske uprave občin Gorenjske (ODLO)",
+      "shortTitle": "Odlok o spremembah in dopolnitvah Odloka o ustanovitvi Skupne občinske uprave občin Gorenjske (ODLO)",
+      "shortCode": "MP_ODLO47863",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Veljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "2023-01-1843",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2023-05-31",
+      "validFrom": "2023-05-31",
+      "validTo": null,
+      "latestPublishedAt": "2023-05-31",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2023-01-1843",
+      "versions": [
+        {
+          "id": "MP_ODLO47863-original",
+          "shortCode": "MP_ODLO47863",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2023-05-31",
+          "effectiveFrom": "2023-05-31",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2023-01-1843",
           "proposer": null
         }
       ]
@@ -10596,9 +10763,7 @@
           "effectiveFrom": "2023-12-01",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO47355"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2023-01-3569",
           "proposer": null
         }
@@ -10857,9 +11022,7 @@
           "effectiveFrom": "2002-05-27",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO3135"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-2272",
           "proposer": null
         }
@@ -10896,9 +11059,7 @@
           "effectiveFrom": "2002-05-27",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11011"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-2273",
           "proposer": null
         }
@@ -10972,9 +11133,7 @@
           "effectiveFrom": "2002-07-12",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO4429"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-2990",
           "proposer": null
         }
@@ -11011,9 +11170,7 @@
           "effectiveFrom": "2002-07-12",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO3135"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-2991",
           "proposer": null
         }
@@ -11124,9 +11281,7 @@
           "effectiveFrom": "2024-09-27",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO45806"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2024-01-2479",
           "proposer": null
         }
@@ -11200,9 +11355,7 @@
           "effectiveFrom": "2002-10-25",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO2096"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-4578",
           "proposer": null
         }
@@ -11239,9 +11392,7 @@
           "effectiveFrom": "2002-10-25",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO3111"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-4579",
           "proposer": null
         }
@@ -11278,9 +11429,7 @@
           "effectiveFrom": "2002-08-02",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO634"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-3366",
           "proposer": null
         }
@@ -11361,6 +11510,43 @@
       ]
     },
     {
+      "id": "MP_ODLO5334",
+      "title": "Odlok o spremembah in dopolnitvah odloka o določitvi pomožnih objektov, za katere ni potrebno lokacijsko dovoljenje na območju Občine Tržič (ODLO)",
+      "shortTitle": "Odlok o spremembah in dopolnitvah odloka o določitvi pomožnih objektov, za katere ni potrebno lokacijsko dovoljenje na območju Občine Tržič (ODLO)",
+      "shortCode": "MP_ODLO5334",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Veljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "2002-01-3369",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2002-08-02",
+      "validFrom": "2002-08-02",
+      "validTo": null,
+      "latestPublishedAt": "2002-08-02",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-3369",
+      "versions": [
+        {
+          "id": "MP_ODLO5334-original",
+          "shortCode": "MP_ODLO5334",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2002-08-02",
+          "effectiveFrom": "2002-08-02",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-3369",
+          "proposer": null
+        }
+      ]
+    },
+    {
       "id": "MP_ODLO53807",
       "title": "Odlok o spremembah in dopolnitvah Odloka o ravnanju z odpadki v Občini Tržič (ODLO)",
       "shortTitle": "Odlok o spremembah in dopolnitvah Odloka o ravnanju z odpadki v Občini Tržič (ODLO)",
@@ -11391,9 +11577,7 @@
           "effectiveFrom": "2024-12-20",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO45807"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2024-01-3532",
           "proposer": null
         }
@@ -11437,45 +11621,6 @@
       ]
     },
     {
-      "id": "MP_ODLO55",
-      "title": "Odlok o spremembah in dopolnitvah odloka o ustanovitvi javnih vzgojno-izobraževalnih zavodov (ODLO)",
-      "shortTitle": "Odlok o spremembah in dopolnitvah odloka o ustanovitvi javnih vzgojno-izobraževalnih zavodov (ODLO)",
-      "shortCode": "MP_ODLO55",
-      "kind": "odlok",
-      "keywords": [],
-      "municipality": "Litija",
-      "status": "Neveljaven predpis",
-      "vrsta": "občinski odlok",
-      "sopNumber": "1999-01-0860",
-      "gazette": null,
-      "issuingBody": "Občina Litija",
-      "adoptedAt": "1999-03-19",
-      "validFrom": "1999-03-19",
-      "validTo": null,
-      "latestPublishedAt": "1999-03-19",
-      "titleOnly": false,
-      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1999-01-0860",
-      "versions": [
-        {
-          "id": "MP_ODLO55-original",
-          "shortCode": "MP_ODLO55",
-          "label": "Izvorno besedilo",
-          "kind": "original",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "1999-03-19",
-          "effectiveFrom": "1999-03-19",
-          "effectiveTo": null,
-          "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11011"
-          ],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1999-01-0860",
-          "proposer": null
-        }
-      ]
-    },
-    {
       "id": "MP_ODLO55313",
       "title": "Odlok o spremembah in dopolnitvah Odloka o glasilu Občine Tržič (ODLO)",
       "shortTitle": "Odlok o spremembah in dopolnitvah Odloka o glasilu Občine Tržič (ODLO)",
@@ -11506,9 +11651,7 @@
           "effectiveFrom": "2025-02-07",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO12125"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2025-01-0299",
           "proposer": null
         }
@@ -11545,49 +11688,8 @@
           "effectiveFrom": "2002-10-11",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO12665"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-4346",
-          "proposer": null
-        }
-      ]
-    },
-    {
-      "id": "MP_ODLO5668",
-      "title": "Odlok o spremembi odloka o odvajanju in čiščenju odpadnih in padavinskih voda na območju Občine Pivka (ODLO)",
-      "shortTitle": "Odlok o spremembi odloka o odvajanju in čiščenju odpadnih in padavinskih voda na območju Občine Pivka (ODLO)",
-      "shortCode": "MP_ODLO5668",
-      "kind": "odlok",
-      "keywords": [],
-      "municipality": "Pivka",
-      "status": "Neveljaven predpis",
-      "vrsta": "občinski odlok",
-      "sopNumber": "2002-01-4516",
-      "gazette": null,
-      "issuingBody": "Občina Pivka",
-      "adoptedAt": "2002-10-24",
-      "validFrom": "2002-10-24",
-      "validTo": null,
-      "latestPublishedAt": "2002-10-24",
-      "titleOnly": false,
-      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-4516",
-      "versions": [
-        {
-          "id": "MP_ODLO5668-original",
-          "shortCode": "MP_ODLO5668",
-          "label": "Izvorno besedilo",
-          "kind": "original",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2002-10-24",
-          "effectiveFrom": "2002-10-24",
-          "effectiveTo": null,
-          "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO4154"
-          ],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-4516",
           "proposer": null
         }
       ]
@@ -11623,9 +11725,7 @@
           "effectiveFrom": "2025-07-04",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO45805"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2025-01-2104",
           "proposer": null
         }
@@ -11699,9 +11799,7 @@
           "effectiveFrom": "2003-01-23",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO3135"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2003-01-0276",
           "proposer": null
         }
@@ -11738,9 +11836,7 @@
           "effectiveFrom": "2003-01-23",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO11011"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2003-01-0277",
           "proposer": null
         }
@@ -11814,9 +11910,7 @@
           "effectiveFrom": "2003-01-23",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO4154"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2003-01-0279",
           "proposer": null
         }
@@ -12038,9 +12132,7 @@
           "effectiveFrom": "2003-04-18",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO5924"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2003-01-1768",
           "proposer": null
         }
@@ -12121,6 +12213,43 @@
       ]
     },
     {
+      "id": "MP_ODLO6644",
+      "title": "Odlok o spremembah in dopolnitvah odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortTitle": "Odlok o spremembah in dopolnitvah odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortCode": "MP_ODLO6644",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "2003-01-3124",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2003-06-30",
+      "validFrom": "2003-06-30",
+      "validTo": null,
+      "latestPublishedAt": "2003-06-30",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2003-01-3124",
+      "versions": [
+        {
+          "id": "MP_ODLO6644-original",
+          "shortCode": "MP_ODLO6644",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2003-06-30",
+          "effectiveFrom": "2003-06-30",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2003-01-3124",
+          "proposer": null
+        }
+      ]
+    },
+    {
       "id": "MP_ODLO6734",
       "title": "Odlok o ustanovitvi javnega zavoda Knjižnica dr. Toneta Pretnarja (ODLO)",
       "shortTitle": "Odlok o ustanovitvi javnega zavoda Knjižnica dr. Toneta Pretnarja (ODLO)",
@@ -12188,9 +12317,7 @@
           "effectiveFrom": "2003-07-29",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO13301"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2003-01-3608",
           "proposer": null
         }
@@ -12301,9 +12428,7 @@
           "effectiveFrom": "2003-11-28",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO12666"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2003-01-5121",
           "proposer": null
         }
@@ -12377,9 +12502,7 @@
           "effectiveFrom": "2004-01-22",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO4154"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2004-01-0287",
           "proposer": null
         }
@@ -12453,9 +12576,7 @@
           "effectiveFrom": "2004-03-19",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO5306"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2004-01-1105",
           "proposer": null
         }
@@ -12492,9 +12613,7 @@
           "effectiveFrom": "2004-03-19",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO4154"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2004-01-1106",
           "proposer": null
         }
@@ -12538,45 +12657,6 @@
       ]
     },
     {
-      "id": "MP_ODLO7877",
-      "title": "Odlok o spremembah in dopolnitvah odloka o odvajanju in čiščenju odpadnih in padavinskih voda na območju Občine Trnovska vas (ODLO)",
-      "shortTitle": "Odlok o spremembah in dopolnitvah odloka o odvajanju in čiščenju odpadnih in padavinskih voda na območju Občine Trnovska vas (ODLO)",
-      "shortCode": "MP_ODLO7877",
-      "kind": "odlok",
-      "keywords": [],
-      "municipality": "Trnovska vas",
-      "status": "Veljaven predpis",
-      "vrsta": "občinski odlok",
-      "sopNumber": "2004-01-2844",
-      "gazette": null,
-      "issuingBody": "Občina Trnovska vas",
-      "adoptedAt": "2004-06-04",
-      "validFrom": "2004-06-04",
-      "validTo": null,
-      "latestPublishedAt": "2004-06-04",
-      "titleOnly": false,
-      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2004-01-2844",
-      "versions": [
-        {
-          "id": "MP_ODLO7877-original",
-          "shortCode": "MP_ODLO7877",
-          "label": "Izvorno besedilo",
-          "kind": "original",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2004-06-04",
-          "effectiveFrom": "2004-06-04",
-          "effectiveTo": null,
-          "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO4154"
-          ],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2004-01-2844",
-          "proposer": null
-        }
-      ]
-    },
-    {
       "id": "MP_ODLO8105",
       "title": "Odlok o spremembi Odloka o turistični taksi v Občini Tržič (ODLO)",
       "shortTitle": "Odlok o spremembi Odloka o turistični taksi v Občini Tržič (ODLO)",
@@ -12607,9 +12687,7 @@
           "effectiveFrom": "2004-07-27",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO844"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2004-01-3675",
           "proposer": null
         }
@@ -12646,9 +12724,7 @@
           "effectiveFrom": "2004-08-12",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO16026"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2004-01-4094",
           "proposer": null
         }
@@ -12685,10 +12761,45 @@
           "effectiveFrom": "1999-12-16",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO408"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1999-01-4858",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "MP_ODLO843",
+      "title": "Odlok o spremembi odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortTitle": "Odlok o spremembi odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortCode": "MP_ODLO843",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "1999-01-4859",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "1999-12-16",
+      "validFrom": "1999-12-16",
+      "validTo": null,
+      "latestPublishedAt": "1999-12-16",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1999-01-4859",
+      "versions": [
+        {
+          "id": "MP_ODLO843-original",
+          "shortCode": "MP_ODLO843",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "1999-12-16",
+          "effectiveFrom": "1999-12-16",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1999-01-4859",
           "proposer": null
         }
       ]
@@ -12761,9 +12872,7 @@
           "effectiveFrom": "2004-12-23",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO7753"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2004-01-5917",
           "proposer": null
         }
@@ -12881,6 +12990,43 @@
       ]
     },
     {
+      "id": "MP_ODLO8810",
+      "title": "Odlok o spremembah in dopolnitvah Odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortTitle": "Odlok o spremembah in dopolnitvah Odloka o nadomestilu za uporabo stavbnega zemljišča (ODLO)",
+      "shortCode": "MP_ODLO8810",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neveljaven predpis",
+      "vrsta": "občinski odlok",
+      "sopNumber": "2005-01-0021",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2005-01-03",
+      "validFrom": "2005-01-03",
+      "validTo": null,
+      "latestPublishedAt": "2005-01-03",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2005-01-0021",
+      "versions": [
+        {
+          "id": "MP_ODLO8810-original",
+          "shortCode": "MP_ODLO8810",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2005-01-03",
+          "effectiveFrom": "2005-01-03",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2005-01-0021",
+          "proposer": null
+        }
+      ]
+    },
+    {
       "id": "MP_ODLO8820",
       "title": "Odlok o spremembah Odloka o gospodarskih javnih službah Občine Tržič (ODLO)",
       "shortTitle": "Odlok o spremembah Odloka o gospodarskih javnih službah Občine Tržič (ODLO)",
@@ -12911,9 +13057,7 @@
           "effectiveFrom": "2005-01-07",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO13301"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2005-01-0042",
           "proposer": null
         }
@@ -13135,9 +13279,7 @@
           "effectiveFrom": "2005-06-30",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO7030"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2005-01-2728",
           "proposer": null
         }
@@ -13174,9 +13316,7 @@
           "effectiveFrom": "2005-07-18",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_ODLO8781"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2005-01-3054",
           "proposer": null
         }
@@ -13990,9 +14130,7 @@
           "effectiveFrom": "2004-08-12",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_PRAV577"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2004-01-4096",
           "proposer": null
         }
@@ -14216,45 +14354,6 @@
           "isCurrent": true,
           "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1996-01-1563",
-          "proposer": null
-        }
-      ]
-    },
-    {
-      "id": "MP_PRAV1785",
-      "title": "Pravilnik o spremembah in dopolnitvah pravilnika o merilih in postopkih za dodeljevanje socialnih stanovanj v najem (PRAV)",
-      "shortTitle": "Pravilnik o spremembah in dopolnitvah pravilnika o merilih in postopkih za dodeljevanje socialnih stanovanj v najem (PRAV)",
-      "shortCode": "MP_PRAV1785",
-      "kind": "pravilnik",
-      "keywords": [],
-      "municipality": "Črnomelj",
-      "status": "Veljaven predpis",
-      "vrsta": "občinski pravilnik",
-      "sopNumber": "1998-01-2067",
-      "gazette": null,
-      "issuingBody": "Občina Črnomelj",
-      "adoptedAt": "1998-06-29",
-      "validFrom": "1998-06-29",
-      "validTo": null,
-      "latestPublishedAt": "1998-06-29",
-      "titleOnly": false,
-      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1998-01-2067",
-      "versions": [
-        {
-          "id": "MP_PRAV1785-original",
-          "shortCode": "MP_PRAV1785",
-          "label": "Izvorno besedilo",
-          "kind": "original",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "1998-06-29",
-          "effectiveFrom": "1998-06-29",
-          "effectiveTo": null,
-          "isCurrent": true,
-          "amendsLawIds": [
-            "MP_PRAV2226"
-          ],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1998-01-2067",
           "proposer": null
         }
       ]
@@ -14771,9 +14870,7 @@
           "effectiveFrom": "2007-01-05",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_PRAV257"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2007-01-0058",
           "proposer": null
         }
@@ -14847,9 +14944,7 @@
           "effectiveFrom": "2007-05-07",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_PRAV78"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2007-01-2215",
           "proposer": null
         }
@@ -15374,6 +15469,43 @@
       ]
     },
     {
+      "id": "MP_PRAV5103",
+      "title": "Pravilnik o spremembah Pravilnika o povračilu stroškov prevoza otrok (PRAV)",
+      "shortTitle": "Pravilnik o spremembah Pravilnika o povračilu stroškov prevoza otrok (PRAV)",
+      "shortCode": "MP_PRAV5103",
+      "kind": "pravilnik",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Veljaven predpis",
+      "vrsta": "občinski pravilnik",
+      "sopNumber": "2013-01-3358",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2013-11-08",
+      "validFrom": "2013-11-08",
+      "validTo": null,
+      "latestPublishedAt": "2013-11-08",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2013-01-3358",
+      "versions": [
+        {
+          "id": "MP_PRAV5103-original",
+          "shortCode": "MP_PRAV5103",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2013-11-08",
+          "effectiveFrom": "2013-11-08",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2013-01-3358",
+          "proposer": null
+        }
+      ]
+    },
+    {
       "id": "MP_PRAV5648",
       "title": "Pravilnik o ohranjanju in spodbujanju razvoja kmetijstva in podeželja v Občini Tržič za programsko obdobje 2015–2020 (PRAV)",
       "shortTitle": "Pravilnik o ohranjanju in spodbujanju razvoja kmetijstva in podeželja v Občini Tržič za programsko obdobje 2015–2020 (PRAV)",
@@ -15552,9 +15684,7 @@
           "effectiveFrom": "2001-11-29",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_PRAV257"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2001-01-4761",
           "proposer": null
         }
@@ -15591,9 +15721,7 @@
           "effectiveFrom": "2018-02-23",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_PRAV4949"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2018-01-0510",
           "proposer": null
         }
@@ -16111,9 +16239,7 @@
           "effectiveFrom": "2024-12-20",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_PRAV6783"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2024-01-3533",
           "proposer": null
         }
@@ -17156,45 +17282,6 @@
       ]
     },
     {
-      "id": "MP_SKLE11996",
-      "title": "Sklep o spremembi Sklepa o vrednosti točke za določitev nadomestila za uporabo stavbnega zemljišča v letu 1992 (SKLE)",
-      "shortTitle": "Sklep o spremembi Sklepa o vrednosti točke za določitev nadomestila za uporabo stavbnega zemljišča v letu 1992 (SKLE)",
-      "shortCode": "MP_SKLE11996",
-      "kind": "sklep",
-      "keywords": [],
-      "municipality": "Mozirje",
-      "status": "Veljaven predpis",
-      "vrsta": "občinski sklep",
-      "sopNumber": "1993-01-1762",
-      "gazette": null,
-      "issuingBody": "Občina Mozirje",
-      "adoptedAt": "1993-07-29",
-      "validFrom": "1993-07-29",
-      "validTo": null,
-      "latestPublishedAt": "1993-07-29",
-      "titleOnly": false,
-      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1993-01-1762",
-      "versions": [
-        {
-          "id": "MP_SKLE11996-original",
-          "shortCode": "MP_SKLE11996",
-          "label": "Izvorno besedilo",
-          "kind": "original",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "1993-07-29",
-          "effectiveFrom": "1993-07-29",
-          "effectiveTo": null,
-          "isCurrent": true,
-          "amendsLawIds": [
-            "MP_SKLE11378"
-          ],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1993-01-1762",
-          "proposer": null
-        }
-      ]
-    },
-    {
       "id": "MP_SKLE12342",
       "title": "Sklep o vrednosti točke za določitev nadomestila za uporabo stavbnega zemljišča v letu 1994 (SKLE)",
       "shortTitle": "Sklep o vrednosti točke za določitev nadomestila za uporabo stavbnega zemljišča v letu 1994 (SKLE)",
@@ -17375,45 +17462,6 @@
           "isCurrent": true,
           "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1994-01-2243",
-          "proposer": null
-        }
-      ]
-    },
-    {
-      "id": "MP_SKLE12765",
-      "title": "Sklep o spremembi sklepa o vrednosti točke za določitev nadomestila za uporabo stavbnega zemljišča v letu 1994 (SKLE)",
-      "shortTitle": "Sklep o spremembi sklepa o vrednosti točke za določitev nadomestila za uporabo stavbnega zemljišča v letu 1994 (SKLE)",
-      "shortCode": "MP_SKLE12765",
-      "kind": "sklep",
-      "keywords": [],
-      "municipality": "Mozirje",
-      "status": "Veljaven predpis",
-      "vrsta": "občinski sklep",
-      "sopNumber": "1994-01-2795",
-      "gazette": null,
-      "issuingBody": "Občina Mozirje",
-      "adoptedAt": "1994-12-15",
-      "validFrom": "1994-12-15",
-      "validTo": null,
-      "latestPublishedAt": "1994-12-15",
-      "titleOnly": false,
-      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1994-01-2795",
-      "versions": [
-        {
-          "id": "MP_SKLE12765-original",
-          "shortCode": "MP_SKLE12765",
-          "label": "Izvorno besedilo",
-          "kind": "original",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "1994-12-15",
-          "effectiveFrom": "1994-12-15",
-          "effectiveTo": null,
-          "isCurrent": true,
-          "amendsLawIds": [
-            "MP_SKLE12342"
-          ],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1994-01-2795",
           "proposer": null
         }
       ]
@@ -17856,9 +17904,7 @@
           "effectiveFrom": "2000-09-29",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_SKLE567"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2000-01-3873",
           "proposer": null
         }
@@ -18975,6 +19021,43 @@
       ]
     },
     {
+      "id": "MP_SKLE30558",
+      "title": "Sklep o imenovanju podžupana Občine Tržič (SKLE)",
+      "shortTitle": "Sklep o imenovanju podžupana Občine Tržič (SKLE)",
+      "shortCode": "MP_SKLE30558",
+      "kind": "sklep",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neznano",
+      "vrsta": "občinski sklep",
+      "sopNumber": "2019-01-0282",
+      "gazette": null,
+      "issuingBody": null,
+      "adoptedAt": "2026-01-04",
+      "validFrom": "2026-01-04",
+      "validTo": null,
+      "latestPublishedAt": "2026-01-04",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2019-01-0282",
+      "versions": [
+        {
+          "id": "MP_SKLE30558-original",
+          "shortCode": "MP_SKLE30558",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2026-01-04",
+          "effectiveFrom": "2026-01-04",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2019-01-0282",
+          "proposer": null
+        }
+      ]
+    },
+    {
       "id": "MP_SKLE30636",
       "title": "Sklep o ukinitvi statusa javnega dobra oziroma splošnega ljudskega premoženja (SKLE)",
       "shortTitle": "Sklep o ukinitvi statusa javnega dobra oziroma splošnega ljudskega premoženja (SKLE)",
@@ -19153,9 +19236,7 @@
           "effectiveFrom": "2002-03-11",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_SKLE6980"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2002-01-0959",
           "proposer": null
         }
@@ -19458,6 +19539,43 @@
       ]
     },
     {
+      "id": "MP_SKLE34250",
+      "title": "Sklep o spremembi Sklepa o imenovanju podžupana Občine Tržič (SKLE)",
+      "shortTitle": "Sklep o spremembi Sklepa o imenovanju podžupana Občine Tržič (SKLE)",
+      "shortCode": "MP_SKLE34250",
+      "kind": "sklep",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Veljaven predpis",
+      "vrsta": "občinski sklep",
+      "sopNumber": "2022-01-1626",
+      "gazette": null,
+      "issuingBody": "Občina Tržič",
+      "adoptedAt": "2022-05-17",
+      "validFrom": "2022-05-17",
+      "validTo": null,
+      "latestPublishedAt": "2022-05-17",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2022-01-1626",
+      "versions": [
+        {
+          "id": "MP_SKLE34250-original",
+          "shortCode": "MP_SKLE34250",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2022-05-17",
+          "effectiveFrom": "2022-05-17",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2022-01-1626",
+          "proposer": null
+        }
+      ]
+    },
+    {
       "id": "MP_SKLE34315",
       "title": "Sklep o javnih parkirnih površinah na območju Občine Tržič, kjer se plačuje parkirnina (SKLE)",
       "shortTitle": "Sklep o javnih parkirnih površinah na območju Občine Tržič, kjer se plačuje parkirnina (SKLE)",
@@ -19562,9 +19680,7 @@
           "effectiveFrom": "2023-02-03",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_SKLE22890"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2023-01-0275",
           "proposer": null
         }
@@ -19786,9 +19902,7 @@
           "effectiveFrom": "2024-06-21",
           "effectiveTo": null,
           "isCurrent": true,
-          "amendsLawIds": [
-            "MP_SKLE33241"
-          ],
+          "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2024-01-1788",
           "proposer": null
         }
@@ -20937,6 +21051,191 @@
           "isCurrent": true,
           "amendsLawIds": [],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1995-01-2994",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "ODLU1155",
+      "title": "Odločba o ugotovitvi, da je bil tretji odstavek 37.b člena Zakona o lokalni samoupravi v neskladju z Ustavo, in o razveljavitvi sodbe Vrhovnega sodišča, sodbe Upravnega sodišča ter sklepa Občinskega sveta Občine Tržič",
+      "shortTitle": "Odločba o ugotovitvi, da je bil tretji odstavek 37.b člena Zakona o lokalni samoupravi v neskladju z Ustavo, in o razveljavitvi sodbe Vrhovnega sodišča, sodbe Upravnega sodišča ter sklepa Občinskega sveta Občine Tržič",
+      "shortCode": "ODLU1155",
+      "kind": "akt",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Objavljen akt brez datuma začetka veljavnosti",
+      "vrsta": "akt",
+      "sopNumber": "2008-01-0997",
+      "gazette": null,
+      "issuingBody": "Ustavno sodišče Republike Slovenije",
+      "adoptedAt": "2008-03-18",
+      "validFrom": "2008-03-18",
+      "validTo": null,
+      "latestPublishedAt": "2008-03-18",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-0997",
+      "versions": [
+        {
+          "id": "ODLU1155-original",
+          "shortCode": "ODLU1155",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2008-03-18",
+          "effectiveFrom": "2008-03-18",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-0997",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "ODLU1444",
+      "title": "Odločba o razveljavitvi 6. člena Odloka o kategorizaciji občinskih javnih cest v Občini Tržič, kolikor kategorizira javno »Begunjska cesta 65«, v delu, ki poteka po zemljišču parc. št. 266/1, k. o. Bistrica",
+      "shortTitle": "Odločba o razveljavitvi 6. člena Odloka o kategorizaciji občinskih javnih cest v Občini Tržič, kolikor kategorizira javno »Begunjska cesta 65«, v delu, ki poteka po zemljišču parc. št. 266/1, k. o. Bistrica",
+      "shortCode": "ODLU1444",
+      "kind": "akt",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Objavljen akt brez datuma začetka veljavnosti",
+      "vrsta": "akt",
+      "sopNumber": "2011-01-2847",
+      "gazette": null,
+      "issuingBody": "Ustavno sodišče Republike Slovenije",
+      "adoptedAt": "2011-07-29",
+      "validFrom": "2011-07-29",
+      "validTo": null,
+      "latestPublishedAt": "2011-07-29",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2011-01-2847",
+      "versions": [
+        {
+          "id": "ODLU1444-original",
+          "shortCode": "ODLU1444",
+          "label": "Izvorno besedilo",
+          "kind": "original",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2011-07-29",
+          "effectiveFrom": "2011-07-29",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2011-01-2847",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "ODLU1719",
+      "title": "Odločba o razveljavitvi 5. člena Odloka o spremembah in dopolnitvah Odloka o kategorizaciji občinskih javnih cest v Občini Tržič, kolikor kategorizira javno pot \"R2 410–Zg. Vetrno–Gozd\" v delu, ki poteka po zemliščih parc. št. 742/2, 752/1 in 752/2, vse k.o. Križe",
+      "shortTitle": "Odločba o razveljavitvi 5. člena Odloka o spremembah in dopolnitvah Odloka o kategorizaciji občinskih javnih cest v Občini Tržič, kolikor kategorizira javno pot \"R2 410–Zg. Vetrno–Gozd\" v delu, ki poteka po zemliščih parc. št. 742/2, 752/1 in 752/2, vse k.o. Križe",
+      "shortCode": "ODLU1719",
+      "kind": "akt",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neznano",
+      "vrsta": "akt",
+      "sopNumber": "2016-01-1191",
+      "gazette": null,
+      "issuingBody": null,
+      "adoptedAt": "2016-04-22",
+      "validFrom": "2016-04-22",
+      "validTo": null,
+      "latestPublishedAt": "2016-04-22",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2016-01-1191",
+      "versions": [
+        {
+          "id": "ODLU1719-original",
+          "shortCode": "ODLU1719",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2016-04-22",
+          "effectiveFrom": "2016-04-22",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2016-01-1191",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "URED4795",
+      "title": "Uredba o določitvi zunanje meje priobalnega zemljišča na nekaterih zemljiških parcelah ob reki Tržiški Bistrici v občini Tržič",
+      "shortTitle": "Uredba o določitvi zunanje meje priobalnega zemljišča na nekaterih zemljiških parcelah ob reki Tržiški Bistrici v občini Tržič",
+      "shortCode": "URED4795",
+      "kind": "uredba",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neznano",
+      "vrsta": "uredba",
+      "sopNumber": "2008-01-0386",
+      "gazette": null,
+      "issuingBody": null,
+      "adoptedAt": "2008-02-05",
+      "validFrom": "2008-02-05",
+      "validTo": null,
+      "latestPublishedAt": "2008-02-05",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-0386",
+      "versions": [
+        {
+          "id": "URED4795-original",
+          "shortCode": "URED4795",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2008-02-05",
+          "effectiveFrom": "2008-02-05",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-0386",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "URED528",
+      "title": "Uredba o prostorskih ureditvenih pogojih za sanacijo degradiranega prostora občine Tržič",
+      "shortTitle": "Uredba o prostorskih ureditvenih pogojih za sanacijo degradiranega prostora občine Tržič",
+      "shortCode": "URED528",
+      "kind": "uredba",
+      "keywords": [],
+      "municipality": "Tržič",
+      "status": "Neznano",
+      "vrsta": "uredba",
+      "sopNumber": "1994-01-2138",
+      "gazette": null,
+      "issuingBody": null,
+      "adoptedAt": "1994-10-07",
+      "validFrom": "1994-10-07",
+      "validTo": null,
+      "latestPublishedAt": "1994-10-07",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=1994-01-2138",
+      "versions": [
+        {
+          "id": "URED528-original",
+          "shortCode": "URED528",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "1994-10-07",
+          "effectiveFrom": "1994-10-07",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=1994-01-2138",
           "proposer": null
         }
       ]
