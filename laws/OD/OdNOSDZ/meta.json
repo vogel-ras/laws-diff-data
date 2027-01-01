@@ -1,0 +1,99 @@
+{
+  "root": "OdNOSDZ",
+  "path": "laws/OD/OdNOSDZ",
+  "members": [
+    {
+      "id": "ODLO2823",
+      "title": "Odlok o notranji organizaciji služb Državnega zbora (OdNOSDZ)",
+      "shortTitle": "Odlok o notranji organizaciji služb Državnega zbora (OdNOSDZ)",
+      "shortCode": "OdNOSDZ",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": null,
+      "status": "Neznano",
+      "vrsta": "odlok",
+      "sopNumber": "2024-01-2182",
+      "gazette": null,
+      "issuingBody": null,
+      "adoptedAt": "2024-08-01",
+      "validFrom": "2024-08-01",
+      "validTo": null,
+      "latestPublishedAt": "2026-12-18",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2024-01-2182",
+      "versions": [
+        {
+          "id": "ODLO2823-original",
+          "shortCode": "OdNOSDZ",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2024-08-01",
+          "effectiveFrom": "2024-08-01",
+          "effectiveTo": null,
+          "isCurrent": false,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2024-01-2182",
+          "proposer": null
+        },
+        {
+          "id": "ODLO2823-amend-ODLO3291",
+          "shortCode": "OdNOSDZ-A",
+          "label": "Sprememba ODLO3291",
+          "kind": "amendment",
+          "sequence": 2,
+          "gazette": null,
+          "publishedAt": "2026-12-18",
+          "effectiveFrom": "2026-12-18",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [
+            "ODLO2823"
+          ],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2026-01-3221",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "ODLO3291",
+      "title": "Odlok o spremembah Odloka o notranji organizaciji služb Državnega zbora (OdNOSDZ-A)",
+      "shortTitle": "Odlok o spremembah Odloka o notranji organizaciji služb Državnega zbora (OdNOSDZ-A)",
+      "shortCode": "OdNOSDZ-A",
+      "kind": "odlok",
+      "keywords": [],
+      "municipality": null,
+      "status": "Veljaven predpis",
+      "vrsta": "odlok",
+      "sopNumber": "2026-01-3221",
+      "gazette": null,
+      "issuingBody": null,
+      "adoptedAt": "2026-12-18",
+      "validFrom": "2026-12-18",
+      "validTo": null,
+      "latestPublishedAt": "2026-12-18",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2026-01-3221",
+      "versions": [
+        {
+          "id": "ODLO3291-original",
+          "shortCode": "OdNOSDZ-A",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2026-12-18",
+          "effectiveFrom": "2026-12-18",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [
+            "ODLO2823"
+          ],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2026-01-3221",
+          "proposer": null
+        }
+      ]
+    }
+  ]
+}
