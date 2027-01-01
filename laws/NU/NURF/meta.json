@@ -223,7 +223,7 @@
       "adoptedAt": "2024-08-12",
       "validFrom": "2024-08-12",
       "validTo": null,
-      "latestPublishedAt": "2024-12-06",
+      "latestPublishedAt": "2026-12-15",
       "titleOnly": false,
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2023-01-0898",
       "versions": [
@@ -269,11 +269,28 @@
           "publishedAt": "2024-12-06",
           "effectiveFrom": "2024-12-06",
           "effectiveTo": null,
-          "isCurrent": true,
+          "isCurrent": false,
           "amendsLawIds": [
             "AKT_1301"
           ],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2024-01-3248",
+          "proposer": null
+        },
+        {
+          "id": "AKT_1301-amend-ANJP353",
+          "shortCode": "NURF-5c",
+          "label": "Sprememba NURF-5c",
+          "kind": "amendment",
+          "sequence": 4,
+          "gazette": null,
+          "publishedAt": "2026-12-15",
+          "effectiveFrom": "2026-12-15",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [
+            "AKT_1301"
+          ],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2026-01-3176",
           "proposer": null
         }
       ]
@@ -499,6 +516,45 @@
             "AKT_1301"
           ],
           "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2024-01-2217",
+          "proposer": null
+        }
+      ]
+    },
+    {
+      "id": "ANJP353",
+      "title": "Splošni akt o spremembah Splošnega akta o načrtu uporabe radijskih frekvenc (NURF-5c)",
+      "shortTitle": "Splošni akt o spremembah Splošnega akta o načrtu uporabe radijskih frekvenc (NURF-5c)",
+      "shortCode": "NURF-5c",
+      "kind": "akt",
+      "keywords": [],
+      "municipality": null,
+      "status": "Veljaven predpis",
+      "vrsta": "akt",
+      "sopNumber": "2026-01-3176",
+      "gazette": null,
+      "issuingBody": null,
+      "adoptedAt": "2026-12-15",
+      "validFrom": "2026-12-15",
+      "validTo": null,
+      "latestPublishedAt": "2026-12-15",
+      "titleOnly": false,
+      "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2026-01-3176",
+      "versions": [
+        {
+          "id": "ANJP353-original",
+          "shortCode": "NURF-5c",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 1,
+          "gazette": null,
+          "publishedAt": "2026-12-15",
+          "effectiveFrom": "2026-12-15",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [
+            "AKT_1301"
+          ],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2026-01-3176",
           "proposer": null
         }
       ]
