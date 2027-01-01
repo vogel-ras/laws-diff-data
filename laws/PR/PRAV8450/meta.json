@@ -23,33 +23,33 @@
       "urlPisrs": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-2492",
       "versions": [
         {
-          "id": "PRAV8450-original",
-          "shortCode": "PRAV8450",
-          "label": "Neuradno prečiščeno besedilo",
-          "kind": "consolidated_unofficial",
-          "sequence": 1,
-          "gazette": null,
-          "publishedAt": "2024-09-16",
-          "effectiveFrom": "2024-09-16",
-          "effectiveTo": null,
-          "isCurrent": false,
-          "amendsLawIds": [],
-          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-2492",
-          "proposer": null
-        },
-        {
           "id": "PRAV8450-npb-PRAV8450",
           "shortCode": "PRAV8450-NPB1",
           "label": "Neuradno prečiščeno besedilo (NPB 11)",
           "kind": "consolidated_unofficial",
-          "sequence": 2,
+          "sequence": 1,
           "gazette": null,
           "publishedAt": "2008-06-13",
           "effectiveFrom": "2008-06-13",
           "effectiveTo": null,
-          "isCurrent": true,
+          "isCurrent": false,
           "amendsLawIds": [],
           "sourceUrl": "https://pisrs.si/pregledNpb?id=PRAV8450",
+          "proposer": null
+        },
+        {
+          "id": "PRAV8450-original",
+          "shortCode": "PRAV8450",
+          "label": "Neuradno prečiščeno besedilo",
+          "kind": "consolidated_unofficial",
+          "sequence": 2,
+          "gazette": null,
+          "publishedAt": "2024-09-16",
+          "effectiveFrom": "2024-09-16",
+          "effectiveTo": null,
+          "isCurrent": true,
+          "amendsLawIds": [],
+          "sourceUrl": "https://www.uradni-list.si/1/objava.jsp?sop=2008-01-2492",
           "proposer": null
         }
       ]
